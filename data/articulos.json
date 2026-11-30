@@ -1,5 +1,52 @@
 [
   {
+    "slug": "ovillos-ganchillos-ronda-aguinaldo",
+    "titulo": "Ovillos, ganchillos y una ronda de aguinaldo",
+    "subtitulo": "Una tarde de labores en San Martín de Unx",
+    "fecha": "2026-11-30",
+    "categoria": "Tradiciones",
+    "etiquetas": [
+      "tradiciones",
+      "mayores",
+      "navidad",
+      "canciones"
+    ],
+    "portada": "tarde-de-ganchillo",
+    "portada_pie": "Tarde de ganchillo en San Martín de Unx. Entre ovillos se recordó la canción del aguinaldo.",
+    "ejemplo": false,
+    "cuerpo": [
+      {
+        "t": "p",
+        "texto": "La vida es otra cosa en San Martín de Unx. Alrededor de los ovillos y los ganchillos nacen los gorros para los nietos, las muñequitas y un sinfín de pequeñas creaciones pensadas para ese familiar querido. Todo se hace para alegrar a la gente que se quiere."
+      },
+      {
+        "t": "p",
+        "texto": "Y mientras tanto, la vida, en todas sus facetas, sale en la conversación: en los chascarrillos y en los comentarios de una a otra punta de la mesa. El ganchillo da para mucho."
+      },
+      {
+        "t": "p",
+        "texto": "Hoy, por ejemplo, ha salido una vieja canción de las rondas que iban pidiendo el aguinaldo de casa en casa. Entre puntada y puntada, la fueron recordando:"
+      },
+      {
+        "t": "cita",
+        "texto": "A esta puerta hemos llegado / con pandereta y tambor; / si nos dan el aguinaldo, / ¡que les bendiga el Señor!"
+      },
+      {
+        "t": "cita",
+        "texto": "Ya llegan las Navidades, / tiempo de paz y alegría; / venimos por el aguinaldo / con muy buena compañía."
+      },
+      {
+        "t": "cita",
+        "texto": "Si nos abren esta puerta, / cantaremos con primor, / y al dueño de esta casa / le deseamos lo mejor."
+      },
+      {
+        "t": "img",
+        "img": "aguinaldo-ganchillo-ia",
+        "pie": "Imagen ilustrativa generada con IA. No es una fotografía real de las vecinas ni de la ronda."
+      }
+    ]
+  },
+  {
     "slug": "sor-maria-muruzabal",
     "titulo": "Sor María Muruzábal",
     "subtitulo": "",
