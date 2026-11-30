@@ -40,6 +40,30 @@
         "texto": "Si nos abren esta puerta, / cantaremos con primor, / y al dueño de esta casa / le deseamos lo mejor."
       },
       {
+        "t": "p",
+        "texto": "Y esta otra, la que se cantaba en San Martín:"
+      },
+      {
+        "t": "cita",
+        "texto": "Dame el aguinaldo, / carita de rosa, / que no tienes cara / de ser tan roñosa."
+      },
+      {
+        "t": "cita",
+        "texto": "Y si me lo das, / y si me lo das, / que pases las Pascuas / con felicidad."
+      },
+      {
+        "t": "cita",
+        "texto": "Y si no me lo das, / y si no me lo das, / que te caiga encima / la campana gorda / de la Catedral."
+      },
+      {
+        "t": "p",
+        "texto": "Y, si abrían la puerta, se respondía con agradecimiento:"
+      },
+      {
+        "t": "cita",
+        "texto": "Gracias vecina, por lo que me has dado, / que Dios te bendiga y te tenga a su lado. / Con este aguinaldo me voy muy contento, / que tengas salud y paz todo el tiempo."
+      },
+      {
         "t": "img",
         "img": "aguinaldo-ganchillo-ia",
         "pie": "Imagen ilustrativa generada con IA. No es una fotografía real de las vecinas ni de la ronda."
