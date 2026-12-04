@@ -268,5 +268,11 @@
     "local": "img/2-aguinaldo-ganchillo-ia.jpg",
     "alt": "Imagen hecha con IA: siete mujeres mayores con trajes tradicionales navarros, sentadas en un banco de una plaza empedrada y tejiendo, con una iglesia románica al fondo",
     "autor": "Imagen generada con IA, aportada por Iñaki Rey"
+  },
+  "coral-san-pedro-olite-2026": {
+    "local": "img/1-coral-san-pedro-olite-2026.jpg",
+    "alt": "La Coral de San Martín de Unx, unas treinta personas vestidas de negro, posando ante el retablo dorado de la iglesia de San Pedro de Olite",
+    "propia": true,
+    "autor": "Coral de San Martín de Unx"
   }
 }
