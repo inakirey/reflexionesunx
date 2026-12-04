@@ -1,5 +1,43 @@
 [
   {
+    "slug": "coral-san-martin-de-unx",
+    "titulo": "Coral de San Martín de Unx",
+    "subtitulo": "Concierto en la iglesia de San Pedro de Olite",
+    "fecha": "2026-12-04",
+    "categoria": "Actividades",
+    "etiquetas": [
+      "actividades",
+      "coral",
+      "música",
+      "olite"
+    ],
+    "portada": "coral-san-pedro-olite-2026",
+    "portada_pie": "La Coral de San Martín de Unx en la iglesia de San Pedro de Olite.",
+    "ejemplo": false,
+    "cuerpo": [
+      {
+        "t": "p",
+        "texto": "El jueves 3 de diciembre nos invitaron a cantar en la Iglesia de San Pedro —o en la «catedral» de Olite, como dicen los sampedreros—."
+      },
+      {
+        "t": "p",
+        "texto": "Quizás por el frío o porque no habíamos ensayado lo suficiente, las voces no estuvieron como debían y el concierto salió un poco flojo."
+      },
+      {
+        "t": "p",
+        "texto": "De puertas para adentro, sin embargo, notamos el cariño del público: aplaudieron bastante y, al terminar, nos decían que habían pasado un buen rato."
+      },
+      {
+        "t": "p",
+        "texto": "Aun así, siendo honestos, sabemos que lo podemos hacer mucho mejor."
+      },
+      {
+        "t": "p",
+        "texto": "Lo cierto es que formar parte del coro es un honor y estos momentos siempre se disfrutan. San Martín tiene un buen coro y, sobre todo, un gran grupo de personas."
+      }
+    ]
+  },
+  {
     "slug": "ovillos-ganchillos-ronda-aguinaldo",
     "titulo": "Ovillos, ganchillos y una ronda de aguinaldo",
     "subtitulo": "Una tarde de labores en San Martín de Unx",
